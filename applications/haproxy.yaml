@@ -9,7 +9,7 @@ spec:
     server: "https://kubernetes.default.svc"
   sources:
     - repoURL: "https://haproxytech.github.io/helm-charts"
-      targetRevision: 1.58.1
+      targetRevision: 1.58.2
       chart: kubernetes-ingress
       helm:
         values: |
